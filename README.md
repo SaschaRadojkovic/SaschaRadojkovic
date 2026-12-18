@@ -11,15 +11,12 @@ I extend open-source firmware and tools with the features they're missing, with 
 
 ---
 
-## What I build
+## Public on GitHub
 
-- **Firmware / embedded (C++)** — ported the Deluge community firmware (ARM embedded) to Linux / Raspberry Pi: own HAL/adapter layer, ALSA audio path, SDL2 panel. Measured on real hardware: −2 ppm clock drift over 82 s, 0 xruns in 2,860 polls.
-- **Firmware features in field use** — "Transition Load Mode" (DJ mode) in the Deluge community firmware: 7 new modules, ~1,800 lines of own spec tests, test kit in field test with three users.
-- **Rust on macOS** — LeapToMidi: Leap Motion as a virtual MIDI device for DAWs, shipped as `.app` + `.dmg`.
-- **Hardware ↔ software bridges** — MediaPipe → OSC → USB-DMX lighting, reacTIVision → Arduino → WS2812, ESP32 servo with web UI, MIDI SysEx decoding.
-- **Agent tooling** — MCP servers (screenshot-based GUI control with 26/26 tests, Ableton Live), voice control for the terminal, local model as code reviewer.
+- **Song Transition Mode (DJ mode)** — a feature for the Deluge community firmware: load the next song *while the current one keeps playing* and hand over at the next bar line, instead of a silent hard swap. Off by default under Settings → Community Features. Source, design docs and filed open problems live on the `release/song-transition-mode` branch of my DelugeFirmware fork.
+- **faderfox-editor (fork, 29 commits ahead of upstream)** — copy/paste & drag & drop for encoders, groups and setups in the Faderfox EC4 editor, plus a native macOS CoreMIDI bridge.
 
-*Frame, not proof: 28 own repos, ~2,000 commits, ~220k lines of own code since late 2025. Most of it runs locally; public repos are coming.*
+*More in the pipeline — a desktop port of the Deluge firmware, Rust MIDI tooling, my agent infrastructure. They'll show up as repos over time.*
 
 ---
 
@@ -61,7 +58,7 @@ I extend open-source firmware and tools with the features they're missing, with 
 
 - **Measured, not claimed** — if I can't measure it, I say so instead of shipping it.
 - **Worker + reviewer agents** on anything risky (architecture, hardware, data loss) — and I read both outputs.
-- **Documented flaws beat hidden ones.**
+- **Documented flaws beat hidden ones** — open problems are filed as issues rather than left silent.
 
 > Nothing I claim goes beyond what I can explain in one sentence.
 
