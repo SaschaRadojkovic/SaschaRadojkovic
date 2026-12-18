@@ -5,6 +5,8 @@ I extend open-source firmware and tools with the features they're missing, with 
 
 20 years of music production. I don't start from zero — I start from judgment.
 
+Essentially: I do **local agentic coding and agent engineering** on [pi](https://github.com/earendil-works/pi) — an open-source agent toolkit (unified LLM API, agent loop, TUI, coding agent CLI) — with local LLMs in the loop wherever they're good enough.
+
 `Debugging is like being a detective in a crime movie where you're also the murderer.`
 
 `If at first you don't succeed, call it version 1.0.`
@@ -68,4 +70,4 @@ I extend open-source firmware and tools with the features they're missing, with 
 
 music production · DIY building · 3D printing · electronics & soldering · e-bike conversions · craftsman
 
-`Turning music and hardware ideas into reality — with a little bit of duct tape and some code.`
+`Turning music and hardware ideas into reality — with a little bit of duct tape, some code and local LLMs.`
