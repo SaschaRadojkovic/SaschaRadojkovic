@@ -1,7 +1,7 @@
 # Hi, I'm Sascha
 
 **Embedded & audio software developer — working agentically with AI coding agents.**
-I extend open-source firmware and tools with the features they're missing, with a fleet of coding agents (pi / Claude / Copilot) and me as the only human decision-maker.
+I extend open-source firmware and tools with the features they're missing, with coding agents on pi and me as the only human decision-maker. Private ideas run on local models only — they never leave my machine.
 
 20 years of music production. I don't start from zero — I start from judgment.
 
